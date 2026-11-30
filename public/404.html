@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>FORM / ATELIER</title>
+    <script>
+      // SPA-фолбэк для статического хостинга: запоминаем путь и возвращаемся на главную,
+      // index.html восстановит маршрут через history.replaceState
+      sessionStorage.redirect = location.href
+      location.replace(location.origin + location.pathname.split('/').slice(0, 2).join('/') + '/')
+    </script>
+  </head>
+  <body></body>
+</html>
