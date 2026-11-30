@@ -18,20 +18,23 @@ import { Projects } from './pages/Projects.tsx'
 import { Services } from './pages/Services.tsx'
 import { Studio } from './pages/Studio.tsx'
 
-const router = createBrowserRouter([
-  {
-    element: <App />,
-    children: [
-      { path: '/', element: <Home /> },
-      { path: '/projects', element: <Projects /> },
-      { path: '/projects/:slug', element: <ProjectPage /> },
-      { path: '/studio', element: <Studio /> },
-      { path: '/services', element: <Services /> },
-      { path: '/contact', element: <Contact /> },
-      { path: '*', element: <NotFound /> },
-    ],
-  },
-])
+const router = createBrowserRouter(
+  [
+    {
+      element: <App />,
+      children: [
+        { path: '/', element: <Home /> },
+        { path: '/projects', element: <Projects /> },
+        { path: '/projects/:slug', element: <ProjectPage /> },
+        { path: '/studio', element: <Studio /> },
+        { path: '/services', element: <Services /> },
+        { path: '/contact', element: <Contact /> },
+        { path: '*', element: <NotFound /> },
+      ],
+    },
+  ],
+  { basename: import.meta.env.BASE_URL },
+)
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
