@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  /* FORM / ATELIER — редакционная светлая тема */
+  --color-bg: #f7f6f2;
+  --color-surface: #efede6;
+  --color-ink: #1c1b18;
+  --color-muted: #6e6a61;
+  --color-line: #ddd9cf;
+  --color-accent: #9a6b4f;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-bg);
+  }
+}
