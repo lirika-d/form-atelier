@@ -70,24 +70,26 @@ export function ProjectPage() {
         </div>
       </div>
 
-      <div className="grid gap-6 md:grid-cols-2">
-        {project.gallery.map((photo, index) => (
-          <Reveal key={photo} className={index === 1 ? 'md:mt-12' : undefined}>
-            <img
-              src={photo}
-              alt={`${project.title} — фото ${index + 2}`}
-              loading="lazy"
-              className="aspect-[4/3] w-full object-cover"
-            />
-          </Reveal>
-        ))}
-      </div>
+      {project.gallery.length > 0 && (
+        <div className={project.gallery.length === 1 ? '' : 'grid gap-6 md:grid-cols-2'}>
+          {project.gallery.map((photo, index) => (
+            <Reveal key={photo} className={index === 1 && project.gallery.length > 1 ? 'md:mt-12' : undefined}>
+              <img
+                src={photo}
+                alt={`${project.title} — фото ${index + 2}`}
+                loading="lazy"
+                className={project.gallery.length === 1 ? 'aspect-[21/10] w-full object-cover' : 'aspect-[4/3] w-full object-cover'}
+              />
+            </Reveal>
+          ))}
+        </div>
+      )}
 
       <Reveal className="mt-16 border-t border-line pt-10 md:mt-24 md:pt-14">
         <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div>
             <p className="font-display text-2xl font-medium tracking-tight md:text-3xl">
-              Хотите так же — под ваш участок?
+              Хотите так же — расскажите о своей задаче
             </p>
             <p className="mt-2 text-sm text-muted">{budgetNote}</p>
           </div>

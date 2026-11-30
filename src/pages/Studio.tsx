@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Reveal } from '@/components/Reveal'
-import { stages } from '@/lib/content'
+import { quotes, stages } from '@/lib/content'
 
 const principles = [
   {
@@ -115,6 +115,26 @@ export function Studio() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
+        <Reveal>
+          <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">Клиенты говорят</p>
+        </Reveal>
+        <div className="mt-10 md:mt-14">
+          {quotes.map((quote) => (
+            <Reveal key={quote.author}>
+              <figure className="border-t border-line py-10 md:py-12">
+                <blockquote className="max-w-4xl font-display text-2xl font-normal italic leading-snug tracking-tight md:text-[32px]">
+                  «{quote.text}»
+                </blockquote>
+                <figcaption className="mt-6 font-mono text-xs uppercase tracking-[0.15em] text-muted">
+                  {quote.author}
+                </figcaption>
+              </figure>
+            </Reveal>
+          ))}
         </div>
       </section>
 

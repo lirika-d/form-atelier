@@ -4,7 +4,7 @@ import { Reveal } from '@/components/Reveal'
 import { cn } from '@/lib/cn'
 import { projects } from '@/lib/content'
 
-const filters = ['Все', 'Частный дом', 'Общественная архитектура'] as const
+const filters = ['Все', 'Частный дом', 'Общественная архитектура', 'Интерьер'] as const
 
 type Filter = (typeof filters)[number]
 
@@ -16,8 +16,8 @@ export function Projects() {
     <section className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
       <Reveal className="flex flex-wrap items-end justify-between gap-6">
         <h1 className="font-display text-4xl font-medium tracking-tight md:text-7xl">Проекты</h1>
-        <p className="text-sm text-muted">
-          {visible.length} из {projects.length} · 2021–2024
+        <p className="font-mono text-sm text-muted">
+          {visible.length} из {projects.length} · 2021–2025
         </p>
       </Reveal>
 
