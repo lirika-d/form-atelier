@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Reveal } from '@/components/Reveal'
-import { quotes, stages } from '@/lib/content'
+import { img, quotes, stages } from '@/lib/content'
 
 const principles = [
   {
@@ -50,7 +50,7 @@ export function Studio() {
       <section className="mx-auto w-full max-w-[1280px] px-5 md:px-10">
         <Reveal>
           <img
-            src="/images/photo-1493397212122-2b85dda8106b.jpg"
+            src={img('photo-1493397212122-2b85dda8106b')}
             alt="Белые гнутые поверхности — деталь фасада павильона"
             className="aspect-[21/9] w-full object-cover"
             loading="lazy"

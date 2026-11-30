@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ProjectCard } from '@/components/ProjectCard'
 import { Reveal } from '@/components/Reveal'
-import { projects, services, stages } from '@/lib/content'
+import { img, projects, services, stages } from '@/lib/content'
 
 const stats = [
   { value: '9', label: 'лет практики' },
@@ -40,7 +40,7 @@ export function Home() {
       <section className="mx-auto mt-14 w-full max-w-[1280px] px-5 md:mt-20 md:px-10">
         <Reveal>
           <img
-            src="/images/photo-1600585154340-be6161a56a0c.jpg"
+            src={img('photo-1600585154340-be6161a56a0c')}
             alt="Дом на сосновом склоне — частный дом студии FORM / ATELIER"
             className="aspect-[16/9] w-full object-cover md:aspect-[21/10]"
           />
@@ -130,7 +130,7 @@ export function Home() {
       <section className="mx-auto grid w-full max-w-[1280px] gap-10 px-5 py-16 md:grid-cols-12 md:px-10 md:py-28">
         <Reveal className="md:col-span-5">
           <img
-            src="/images/photo-1486718448742-163732cd1544.jpg"
+            src={img('photo-1486718448742-163732cd1544')}
             alt="Павильон Терра — фасад из терракотовых ламелей"
             className="aspect-[3/4] w-full object-cover"
             loading="lazy"

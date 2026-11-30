@@ -12,7 +12,7 @@ export type Project = {
   description: string[]
 }
 
-const img = (id: string) => `/images/${id}.jpg`
+export const img = (id: string) => `${import.meta.env.BASE_URL}images/${id}.jpg`
 
 // Галереи курируются по правилу «одно место»: материал, свет и среда фото
 // должны читаться как один объект. Лучше меньше фото, но правдиво.
