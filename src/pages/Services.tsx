@@ -5,9 +5,9 @@ import { services, stages } from '@/lib/content'
 export function Services() {
   return (
     <>
-      <section className="mx-auto w-full max-w-[1400px] px-5 py-16 md:px-10 md:py-24">
+      <section className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
         <Reveal>
-          <p className="text-xs uppercase tracking-[0.3em] text-muted">Услуги</p>
+          <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">Услуги</p>
           <h1 className="mt-6 max-w-4xl font-display text-4xl font-medium leading-[1.05] tracking-tight md:text-7xl">
             Три направления, один стандарт качества
           </h1>
@@ -27,7 +27,7 @@ export function Services() {
       </section>
 
       <section className="border-y border-line bg-surface">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-16 md:px-10 md:py-24">
+        <div className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
           <Reveal>
             <h2 className="font-display text-3xl font-medium tracking-tight md:text-5xl">Этапы работы</h2>
           </Reveal>
@@ -45,7 +45,7 @@ export function Services() {
         </div>
       </section>
 
-      <section className="mx-auto w-full max-w-[1400px] px-5 py-16 text-center md:px-10 md:py-24">
+      <section className="mx-auto w-full max-w-[1280px] px-5 py-16 text-center md:px-10 md:py-24">
         <Reveal>
           <h2 className="mx-auto max-w-2xl font-display text-3xl font-medium leading-tight tracking-tight md:text-5xl">
             Первый шаг — просто разговор

@@ -27,8 +27,8 @@ export function SiteHeader() {
         scrolled || menuOpen ? 'border-line bg-bg/90 backdrop-blur-md' : 'border-transparent',
       )}
     >
-      <div className="mx-auto flex h-16 w-full max-w-[1400px] items-center justify-between px-5 md:h-20 md:px-10">
-        <Link to="/" className="font-display text-lg font-semibold tracking-tight md:text-xl">
+      <div className="mx-auto flex h-16 w-full max-w-[1280px] items-center justify-between px-5 md:h-20 md:px-10">
+        <Link to="/" className="font-display text-lg font-medium tracking-tight md:text-xl">
           FORM<span className="text-accent"> / </span>ATELIER
         </Link>
         <nav className="hidden items-center gap-10 md:flex" aria-label="Основная навигация">
@@ -66,7 +66,7 @@ export function SiteHeader() {
       </div>
       {menuOpen && (
         <nav className="border-t border-line md:hidden" aria-label="Мобильная навигация">
-          <div className="mx-auto flex w-full max-w-[1400px] flex-col px-5 py-4">
+          <div className="mx-auto flex w-full max-w-[1280px] flex-col px-5 py-4">
             {navLinks.map((link) => (
               <NavLink
                 key={link.to}

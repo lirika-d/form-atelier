@@ -14,13 +14,13 @@ export function Home() {
 
   return (
     <>
-      <section className="mx-auto w-full max-w-[1400px] px-5 pt-16 md:px-10 md:pt-28">
+      <section className="mx-auto w-full max-w-[1280px] px-5 pt-16 md:px-10 md:pt-28">
         <Reveal>
-          <p className="text-xs uppercase tracking-[0.3em] text-muted">Архитектурная студия — Санкт-Петербург</p>
+          <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">Архитектурная студия — Санкт-Петербург</p>
         </Reveal>
         <Reveal>
           <h1 className="mt-6 max-w-5xl font-display text-[42px] font-medium leading-[1.05] tracking-tight md:text-7xl lg:text-[88px]">
-            Архитектура, в которой хочется жить
+            Архитектура, в которой живут
           </h1>
         </Reveal>
         <Reveal className="mt-8 flex flex-col gap-8 md:mt-12 md:flex-row md:items-end md:justify-between">
@@ -37,7 +37,7 @@ export function Home() {
         </Reveal>
       </section>
 
-      <section className="mx-auto mt-14 w-full max-w-[1400px] px-5 md:mt-20 md:px-10">
+      <section className="mx-auto mt-14 w-full max-w-[1280px] px-5 md:mt-20 md:px-10">
         <Reveal>
           <img
             src="/images/photo-1600585154340-be6161a56a0c.jpg"
@@ -49,15 +49,18 @@ export function Home() {
           {stats.map((stat) => (
             <Reveal key={stat.label}>
               <p className="font-display text-3xl font-medium md:text-5xl">{stat.value}</p>
-              <p className="mt-2 text-xs uppercase tracking-[0.15em] text-muted md:text-sm">{stat.label}</p>
+              <p className="mt-2 font-mono text-xs uppercase tracking-[0.15em] text-muted md:text-sm">{stat.label}</p>
             </Reveal>
           ))}
         </div>
       </section>
 
-      <section className="mx-auto w-full max-w-[1400px] px-5 py-16 md:px-10 md:py-28">
+      <section className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-28">
         <Reveal className="flex items-end justify-between gap-6">
-          <h2 className="font-display text-3xl font-medium tracking-tight md:text-5xl">Избранные проекты</h2>
+          <div>
+            <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">01 / Проекты</p>
+            <h2 className="mt-4 font-display text-3xl font-medium tracking-tight md:text-5xl">Избранные проекты</h2>
+          </div>
           <Link
             to="/projects"
             className="hidden shrink-0 border-b border-ink pb-1 text-sm uppercase tracking-[0.2em] transition-colors duration-200 hover:border-accent hover:text-accent md:inline-block"
@@ -85,9 +88,10 @@ export function Home() {
       </section>
 
       <section className="border-y border-line bg-surface">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-16 md:px-10 md:py-24">
+        <div className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
           <Reveal>
-            <h2 className="font-display text-3xl font-medium tracking-tight md:text-5xl">Что мы делаем</h2>
+            <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">02 / Услуги</p>
+            <h2 className="mt-4 font-display text-3xl font-medium tracking-tight md:text-5xl">Что мы делаем</h2>
           </Reveal>
           <div className="mt-10 md:mt-14">
             {services.map((service, index) => (
@@ -111,7 +115,7 @@ export function Home() {
         </div>
       </section>
 
-      <section className="mx-auto grid w-full max-w-[1400px] gap-10 px-5 py-16 md:grid-cols-12 md:px-10 md:py-28">
+      <section className="mx-auto grid w-full max-w-[1280px] gap-10 px-5 py-16 md:grid-cols-12 md:px-10 md:py-28">
         <Reveal className="md:col-span-5">
           <img
             src="/images/photo-1486718448742-163732cd1544.jpg"
@@ -121,7 +125,7 @@ export function Home() {
           />
         </Reveal>
         <Reveal className="flex flex-col justify-center md:col-span-6 md:col-start-7">
-          <p className="text-xs uppercase tracking-[0.3em] text-muted">Студия</p>
+          <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">03 / Студия</p>
           <h2 className="mt-6 font-display text-3xl font-medium leading-tight tracking-tight md:text-5xl">
             Мы верим в архитектуру, которой не нужно объяснение
           </h2>
@@ -139,7 +143,7 @@ export function Home() {
       </section>
 
       <section className="border-t border-line">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-16 text-center md:px-10 md:py-24">
+        <div className="mx-auto w-full max-w-[1280px] px-5 py-16 text-center md:px-10 md:py-24">
           <Reveal>
             <h2 className="mx-auto max-w-3xl font-display text-3xl font-medium leading-tight tracking-tight md:text-5xl">
               Расскажите о вашем участке — предложим, что на нём построить

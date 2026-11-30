@@ -13,7 +13,7 @@ export function Projects() {
   const visible = filter === 'Все' ? projects : projects.filter((p) => p.category === filter)
 
   return (
-    <section className="mx-auto w-full max-w-[1400px] px-5 py-16 md:px-10 md:py-24">
+    <section className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
       <Reveal className="flex flex-wrap items-end justify-between gap-6">
         <h1 className="font-display text-4xl font-medium tracking-tight md:text-7xl">Проекты</h1>
         <p className="text-sm text-muted">

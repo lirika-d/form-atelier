@@ -21,7 +21,7 @@ export function ProjectPage() {
   ]
 
   return (
-    <article className="mx-auto w-full max-w-[1400px] px-5 py-12 md:px-10 md:py-20">
+    <article className="mx-auto w-full max-w-[1280px] px-5 py-12 md:px-10 md:py-20">
       <Reveal>
         <Link
           to="/projects"
@@ -50,7 +50,7 @@ export function ProjectPage() {
         <dl className="grid grid-cols-2 gap-6 border-b border-line py-8 md:grid-cols-5 md:py-10">
           {meta.map((item) => (
             <div key={item.label}>
-              <dt className="text-xs uppercase tracking-[0.15em] text-muted">{item.label}</dt>
+              <dt className="font-mono text-xs uppercase tracking-[0.15em] text-muted">{item.label}</dt>
               <dd className="mt-2 text-sm font-medium md:text-base">{item.value}</dd>
             </div>
           ))}
@@ -59,7 +59,7 @@ export function ProjectPage() {
 
       <div className="grid gap-12 py-12 md:grid-cols-12 md:py-20">
         <Reveal className="md:col-span-3">
-          <h2 className="text-xs uppercase tracking-[0.3em] text-muted">О проекте</h2>
+          <h2 className="font-mono text-xs uppercase tracking-[0.3em] text-muted">О проекте</h2>
         </Reveal>
         <div className="flex flex-col gap-6 md:col-span-7 md:col-start-5">
           {project.description.map((paragraph) => (
@@ -84,7 +84,7 @@ export function ProjectPage() {
       </div>
 
       <Reveal className="mt-16 border-t border-line pt-10 md:mt-24 md:pt-14">
-        <p className="text-xs uppercase tracking-[0.3em] text-muted">Следующий проект</p>
+        <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">Следующий проект</p>
         <Link
           to={`/projects/${next.slug}`}
           className="group mt-4 inline-flex items-baseline gap-4"

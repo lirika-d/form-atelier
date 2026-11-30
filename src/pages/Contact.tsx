@@ -63,9 +63,9 @@ export function Contact() {
   }
 
   return (
-    <section className="mx-auto grid w-full max-w-[1400px] gap-14 px-5 py-16 md:grid-cols-12 md:px-10 md:py-24">
+    <section className="mx-auto grid w-full max-w-[1280px] gap-14 px-5 py-16 md:grid-cols-12 md:px-10 md:py-24">
       <Reveal className="md:col-span-5">
-        <p className="text-xs uppercase tracking-[0.3em] text-muted">Контакт</p>
+        <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">Контакт</p>
         <h1 className="mt-6 font-display text-4xl font-medium leading-[1.05] tracking-tight md:text-6xl">
           Расскажите о вашем проекте
         </h1>
@@ -89,7 +89,7 @@ export function Contact() {
         ) : (
           <form onSubmit={onSubmit} noValidate className="flex flex-col gap-6">
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="name" className="text-xs uppercase tracking-[0.15em] text-muted">
+              <label htmlFor="name" className="font-mono text-xs uppercase tracking-[0.15em] text-muted">
                 Имя
               </label>
               <input
@@ -111,7 +111,7 @@ export function Contact() {
               )}
             </div>
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="contact-field" className="text-xs uppercase tracking-[0.15em] text-muted">
+              <label htmlFor="contact-field" className="font-mono text-xs uppercase tracking-[0.15em] text-muted">
                 Телефон или почта
               </label>
               <input
@@ -132,7 +132,7 @@ export function Contact() {
               )}
             </div>
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="object-type" className="text-xs uppercase tracking-[0.15em] text-muted">
+              <label htmlFor="object-type" className="font-mono text-xs uppercase tracking-[0.15em] text-muted">
                 Тип объекта
               </label>
               <select
@@ -150,7 +150,7 @@ export function Contact() {
               </select>
             </div>
             <div className="flex flex-col gap-1.5">
-              <label htmlFor="message" className="text-xs uppercase tracking-[0.15em] text-muted">
+              <label htmlFor="message" className="font-mono text-xs uppercase tracking-[0.15em] text-muted">
                 О задаче
               </label>
               <textarea

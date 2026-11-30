@@ -14,7 +14,11 @@
 
 ## Стек
 
-Vite 8 · React 19 · TypeScript 7 · Tailwind CSS 4 · React Router 7 · шрифты Fraunces и Inter (self-hosted через Fontsource)
+Vite 8 · React 19 · TypeScript 7 · Tailwind CSS 4 · React Router 7 · шрифты Fraunces, Archivo и JetBrains Mono (self-hosted через Fontsource)
+
+## Фотографии
+
+Архитектурные снимки — с [Unsplash](https://unsplash.com) (свободная лицензия, коммерческое использование разрешено), скачаны и раздаются локально из `public/images`: фасады, частные дома, общественная архитектура.
 
 ## Разработка
 

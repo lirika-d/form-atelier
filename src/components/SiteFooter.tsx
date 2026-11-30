@@ -10,9 +10,9 @@ const footerLinks = [
 export function SiteFooter() {
   return (
     <footer className="border-t border-line">
-      <div className="mx-auto grid w-full max-w-[1400px] gap-10 px-5 py-14 md:grid-cols-3 md:px-10">
+      <div className="mx-auto grid w-full max-w-[1280px] gap-10 px-5 py-14 md:grid-cols-3 md:px-10">
         <div>
-          <p className="font-display text-xl font-semibold tracking-tight">
+          <p className="font-display text-xl font-medium tracking-tight">
             FORM<span className="text-accent"> / </span>ATELIER
           </p>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted">
@@ -41,7 +41,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-line">
-        <div className="mx-auto flex w-full max-w-[1400px] flex-col gap-2 px-5 py-6 text-xs text-muted md:flex-row md:items-center md:justify-between md:px-10">
+        <div className="mx-auto flex w-full max-w-[1280px] flex-col gap-2 px-5 py-6 text-xs text-muted md:flex-row md:items-center md:justify-between md:px-10">
           <p>© 2026 FORM / ATELIER</p>
           <p>Демонстрационный проект: студия и проекты вымышлены.</p>
         </div>

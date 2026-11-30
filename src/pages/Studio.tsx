@@ -30,9 +30,9 @@ const team = [
 export function Studio() {
   return (
     <>
-      <section className="mx-auto w-full max-w-[1400px] px-5 py-16 md:px-10 md:py-24">
+      <section className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
         <Reveal>
-          <p className="text-xs uppercase tracking-[0.3em] text-muted">Студия</p>
+          <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">Студия</p>
           <h1 className="mt-6 max-w-4xl font-display text-4xl font-medium leading-[1.05] tracking-tight md:text-7xl">
             Девять лет проектируем тишину, свет и пропорцию
           </h1>
@@ -46,7 +46,7 @@ export function Studio() {
         </Reveal>
       </section>
 
-      <section className="mx-auto w-full max-w-[1400px] px-5 md:px-10">
+      <section className="mx-auto w-full max-w-[1280px] px-5 md:px-10">
         <Reveal>
           <img
             src="/images/photo-1493397212122-2b85dda8106b.jpg"
@@ -57,7 +57,7 @@ export function Studio() {
         </Reveal>
       </section>
 
-      <section className="mx-auto w-full max-w-[1400px] px-5 py-16 md:px-10 md:py-24">
+      <section className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
         <Reveal>
           <h2 className="font-display text-3xl font-medium tracking-tight md:text-5xl">Принципы</h2>
         </Reveal>
@@ -75,7 +75,7 @@ export function Studio() {
       </section>
 
       <section className="border-y border-line bg-surface">
-        <div className="mx-auto w-full max-w-[1400px] px-5 py-16 md:px-10 md:py-24">
+        <div className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
           <Reveal>
             <h2 className="font-display text-3xl font-medium tracking-tight md:text-5xl">Команда</h2>
           </Reveal>
@@ -92,7 +92,7 @@ export function Studio() {
         </div>
       </section>
 
-      <section className="mx-auto w-full max-w-[1400px] px-5 py-16 text-center md:px-10 md:py-24">
+      <section className="mx-auto w-full max-w-[1280px] px-5 py-16 text-center md:px-10 md:py-24">
         <Reveal>
           <h2 className="mx-auto max-w-2xl font-display text-3xl font-medium leading-tight tracking-tight md:text-5xl">
             Хотите работать с нами — или у нас?
