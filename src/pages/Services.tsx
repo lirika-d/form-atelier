@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Reveal } from '@/components/Reveal'
-import { services, stages } from '@/lib/content'
-
+import { services } from '@/lib/content'
 export function Services() {
   return (
     <>
@@ -23,25 +22,6 @@ export function Services() {
               </div>
             </Reveal>
           ))}
-        </div>
-      </section>
-
-      <section className="border-y border-line bg-surface">
-        <div className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
-          <Reveal>
-            <h2 className="font-display text-3xl font-medium tracking-tight md:text-5xl">Этапы работы</h2>
-          </Reveal>
-          <div className="mt-10 md:mt-14">
-            {stages.map((stage, index) => (
-              <Reveal key={stage.title}>
-                <div className="grid gap-2 border-t border-line py-6 md:grid-cols-12 md:items-baseline md:py-8">
-                  <span className="text-sm text-accent md:col-span-1">{String(index + 1).padStart(2, '0')}</span>
-                  <h3 className="font-display text-xl font-medium md:col-span-4">{stage.title}</h3>
-                  <p className="max-w-xl leading-relaxed text-muted md:col-span-7">{stage.text}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
         </div>
       </section>
 

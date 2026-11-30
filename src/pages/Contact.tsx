@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { Reveal } from '@/components/Reveal'
 import { cn } from '@/lib/cn'
+import { budgetNote } from '@/lib/content'
 
 type Values = {
   name: string
@@ -80,6 +81,7 @@ export function Contact() {
             +7 (812) 000-00-00
           </a>
           <p className="text-muted">Санкт-Петербург, наб. реки Мойки, 42</p>
+          <p className="font-mono text-xs uppercase tracking-[0.15em] text-muted">{budgetNote}</p>
         </div>
       </Reveal>
 

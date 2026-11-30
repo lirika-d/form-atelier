@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 import { Reveal } from '@/components/Reveal'
-import { getNextProject, getProject } from '@/lib/content'
+import { budgetNote, getNextProject, getProject } from '@/lib/content'
 import { NotFound } from './NotFound'
 
 export function ProjectPage() {
@@ -84,6 +84,23 @@ export function ProjectPage() {
       </div>
 
       <Reveal className="mt-16 border-t border-line pt-10 md:mt-24 md:pt-14">
+        <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p className="font-display text-2xl font-medium tracking-tight md:text-3xl">
+              Хотите так же — под ваш участок?
+            </p>
+            <p className="mt-2 text-sm text-muted">{budgetNote}</p>
+          </div>
+          <Link
+            to="/contact"
+            className="w-fit shrink-0 border border-ink px-8 py-4 text-sm uppercase tracking-[0.2em] transition-colors duration-200 hover:bg-ink hover:text-bg"
+          >
+            Обсудить похожий проект
+          </Link>
+        </div>
+      </Reveal>
+
+      <Reveal className="mt-14 border-t border-line pt-10 md:mt-16 md:pt-14">
         <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">Следующий проект</p>
         <Link
           to={`/projects/${next.slug}`}

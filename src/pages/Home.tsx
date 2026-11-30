@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ProjectCard } from '@/components/ProjectCard'
 import { Reveal } from '@/components/Reveal'
-import { projects, services } from '@/lib/content'
+import { projects, services, stages } from '@/lib/content'
 
 const stats = [
   { value: '9', label: 'лет практики' },
@@ -104,6 +104,18 @@ export function Home() {
               </Reveal>
             ))}
           </div>
+          <Reveal>
+            <div className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-2 border-t border-line pt-7 font-mono text-xs uppercase tracking-[0.15em] text-muted md:mt-12">
+              {stages.map((stage, index) => (
+                <span key={stage.title} className="flex items-center gap-3">
+                  {index > 0 && <span className="text-accent">→</span>}
+                  <span>
+                    {stage.title} <span className="text-ink">· {stage.duration}</span>
+                  </span>
+                </span>
+              ))}
+            </div>
+          </Reveal>
           <Reveal>
             <Link
               to="/services"

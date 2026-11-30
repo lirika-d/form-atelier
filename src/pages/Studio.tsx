@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Reveal } from '@/components/Reveal'
+import { stages } from '@/lib/content'
 
 const principles = [
   {
@@ -75,6 +76,31 @@ export function Studio() {
       </section>
 
       <section className="border-y border-line bg-surface">
+        <div className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
+          <Reveal>
+            <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">Этапы</p>
+            <h2 className="mt-4 font-display text-3xl font-medium tracking-tight md:text-5xl">Как идёт работа</h2>
+          </Reveal>
+          <div className="mt-10 md:mt-14">
+            {stages.map((stage, index) => (
+              <Reveal key={stage.title}>
+                <div className="grid gap-2 border-t border-line py-6 md:grid-cols-12 md:items-baseline md:py-8">
+                  <span className="font-mono text-sm text-accent md:col-span-1">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <h3 className="font-display text-xl font-medium md:col-span-4">{stage.title}</h3>
+                  <p className="font-mono text-sm text-muted md:col-span-3">{stage.duration}</p>
+                  <p className="leading-relaxed text-muted md:col-span-4">
+                    На руках: <span className="text-ink">{stage.result}</span>
+                  </p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-b border-line bg-surface">
         <div className="mx-auto w-full max-w-[1280px] px-5 py-16 md:px-10 md:py-24">
           <Reveal>
             <h2 className="font-display text-3xl font-medium tracking-tight md:text-5xl">Команда</h2>
