@@ -82,6 +82,13 @@ export function SiteHeader() {
                 {link.label}
               </NavLink>
             ))}
+            <Link
+              to="/contact"
+              onClick={() => setMenuOpen(false)}
+              className="mt-4 w-full border border-ink px-5 py-2.5 text-center text-sm tracking-wide transition-colors duration-200 hover:bg-ink hover:text-bg"
+            >
+              Обсудить проект
+            </Link>
           </div>
         </nav>
       )}
